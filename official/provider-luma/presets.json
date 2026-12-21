@@ -1,0 +1,109 @@
+[
+  {
+    "id": "luma-image",
+    "platform": "luma",
+    "platformName": "Luma AI",
+    "name": "Luma Uni-1.1",
+    "modelOptions": [
+      {
+        "id": "uni-1-max",
+        "name": "Luma Uni-1 Max"
+      }
+    ],
+    "summary": "用文字生成分镜图和概念图",
+    "keyUrl": "https://agents.lumalabs.ai",
+    "helpUrl": "https://docs.agents.lumalabs.ai/guides/model/",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://agents.lumalabs.ai/v1",
+      "submitPath": "/generations",
+      "pollPath": "/generations/{{id}}",
+      "taskIdPath": "id",
+      "statusPath": "state",
+      "successValues": "completed",
+      "failureValues": "failed",
+      "resultPath": "output.0.url",
+      "model": "uni-1",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      }
+    },
+    "body": {
+      "model": "{{model}}",
+      "type": "image",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}"
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "uni-"
+      ]
+    }
+  },
+  {
+    "id": "luma-video",
+    "platform": "luma",
+    "platformName": "Luma AI",
+    "name": "Luma Ray 3.2",
+    "summary": "用文字生成 5 或 10 秒的分镜视频",
+    "keyUrl": "https://agents.lumalabs.ai",
+    "helpUrl": "https://docs.agents.lumalabs.ai/guides/model/",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "video",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "durationFormat": "seconds-suffix",
+      "baseUrl": "https://agents.lumalabs.ai/v1",
+      "submitPath": "/generations",
+      "pollPath": "/generations/{{id}}",
+      "taskIdPath": "id",
+      "statusPath": "state",
+      "successValues": "completed",
+      "failureValues": "failed",
+      "resultPath": "output.0.url",
+      "model": "ray-3.2",
+      "maxDuration": 10,
+      "durationOptions": "5,10",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      }
+    },
+    "body": {
+      "model": "{{model}}",
+      "type": "video",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}",
+      "video": {
+        "resolution": "720p",
+        "duration": "{{duration}}"
+      }
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "ray-"
+      ]
+    }
+  }
+]

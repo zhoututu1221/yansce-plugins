@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-ark",
+  "name": "火山方舟",
+  "version": "1.0.0",
+  "description": "提供 火山方舟 的剧本与拆镜、图片生成、视频生成服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "国内",
+    "剧本",
+    "生图",
+    "视频"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}

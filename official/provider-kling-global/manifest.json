@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-kling-global",
+  "name": "可灵 AI（国际）",
+  "version": "1.0.0",
+  "description": "提供 可灵 AI（国际） 的视频生成服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "海外",
+    "视频"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}

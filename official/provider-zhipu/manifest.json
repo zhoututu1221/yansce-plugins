@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-zhipu",
+  "name": "智谱 BigModel",
+  "version": "1.0.0",
+  "description": "智谱 GLM 系列大模型，中文剧本撰写与结构化拆镜表现均衡",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ]
+}

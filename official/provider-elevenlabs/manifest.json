@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-elevenlabs",
+  "name": "ElevenLabs",
+  "version": "1.0.0",
+  "description": "高拟真多语种角色声音设计，适合定制专属音色样本",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "海外",
+    "声音"
+  ]
+}

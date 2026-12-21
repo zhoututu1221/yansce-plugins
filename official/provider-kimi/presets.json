@@ -1,0 +1,37 @@
+[
+  {
+    "id": "kimi-script",
+    "platform": "kimi",
+    "platformName": "月之暗面 Kimi",
+    "name": "Kimi K3.1 Pro",
+    "modelOptions": [
+      {
+        "id": "kimi-k3.1-pro-highspeed",
+        "name": "Kimi K3.1 Pro HighSpeed",
+        "vision": true
+      },
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vision": true
+      },
+      {
+        "id": "kimi-k2.6",
+        "name": "Kimi K2.6",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://platform.kimi.com/console/api-keys",
+    "helpUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.moonshot.cn/v1",
+      "model": "kimi-k3.1-pro",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

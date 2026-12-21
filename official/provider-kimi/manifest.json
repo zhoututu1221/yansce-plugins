@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-kimi",
+  "name": "月之暗面 Kimi",
+  "version": "1.0.0",
+  "description": "月之暗面长文本大模型，擅长长剧本续写、改编与结构拆解",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ]
+}

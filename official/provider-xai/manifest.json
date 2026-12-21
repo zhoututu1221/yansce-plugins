@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-xai",
+  "name": "xAI Grok",
+  "version": "1.0.0",
+  "description": "xAI Grok 全家桶，支持文本剧本、Grok Imagine 生图与视频",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "海外",
+    "剧本",
+    "生图",
+    "视频"
+  ]
+}

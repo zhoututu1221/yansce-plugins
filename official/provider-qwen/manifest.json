@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-qwen",
+  "name": "阿里云百炼",
+  "version": "1.0.0",
+  "description": "提供 阿里云百炼 的剧本与拆镜、图片生成、视频生成、角色声音设计服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "国内",
+    "剧本",
+    "生图",
+    "视频",
+    "声音"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}

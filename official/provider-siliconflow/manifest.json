@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-siliconflow",
+  "name": "硅基流动 SiliconFlow",
+  "version": "1.0.0",
+  "description": "国内高性价比模型聚合平台，提供 DeepSeek、MOSS 生图等服务",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "聚合平台",
+    "剧本",
+    "生图"
+  ]
+}

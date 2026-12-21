@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "id": "shot-statistics",
+  "name": "分镜统计",
+  "version": "1.0.0",
+  "author": "言戏",
+  "description": "汇总当前剧集的分镜数、预计时长和已采用的图像与视频。",
+  "category": "tool",
+  "tags": [
+    "分镜",
+    "统计"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "stats",
+        "title": "分镜统计",
+        "entry": "main.js",
+        "permissions": [
+          "shots:read"
+        ]
+      }
+    ]
+  }
+}

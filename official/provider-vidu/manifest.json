@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-vidu",
+  "name": "Vidu 生数科技",
+  "version": "1.0.0",
+  "description": "生数科技国产视频生成模型，擅长多图参考与主体一致性保持",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "视频"
+  ]
+}

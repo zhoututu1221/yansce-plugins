@@ -1,0 +1,154 @@
+[
+  {
+    "id": "xai-script",
+    "platform": "xai",
+    "platformName": "xAI Grok",
+    "name": "Grok 4.7",
+    "modelOptions": [
+      {
+        "id": "grok-4.6",
+        "name": "Grok 4.6",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://console.x.ai",
+    "helpUrl": "https://docs.x.ai/developers/models",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.x.ai/v1",
+      "model": "grok-4.7",
+      "protocol": "chat",
+      "vision": true,
+      "chatStyle": "responses"
+    }
+  },
+  {
+    "id": "xai-image",
+    "platform": "xai",
+    "platformName": "xAI Grok",
+    "name": "Grok Imagine Image 2.0",
+    "summary": "生成角色、场景和封面，可带一张参考图",
+    "keyUrl": "https://console.x.ai",
+    "helpUrl": "https://docs.x.ai/developers/model-capabilities/imagine",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://api.x.ai/v1",
+      "model": "grok-imagine-image-2.0",
+      "submitPath": "/images/generations",
+      "referenceSubmitPath": "/images/edits",
+      "resultPath": "data.0.b64_json",
+      "resultEncoding": "base64",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 1,
+      "imageFormat": "xai"
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}",
+      "resolution": "1k",
+      "response_format": "b64_json",
+      "n": 1
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}",
+      "resolution": "1k",
+      "response_format": "b64_json",
+      "n": 1,
+      "image": "{{firstFrame}}"
+    },
+    "modelList": {
+      "path": "/image-generation-models",
+      "prefixes": [
+        "grok-imagine-image-2."
+      ]
+    }
+  },
+  {
+    "id": "xai-video",
+    "platform": "xai",
+    "platformName": "xAI Grok",
+    "name": "Grok Imagine Video 1.5",
+    "modelOptions": [
+      {
+        "id": "grok-imagine-video-1.5-lite",
+        "name": "Grok Imagine Video 1.5 Lite"
+      }
+    ],
+    "summary": "用文字或一张首帧图生成 1–15 秒有声视频",
+    "keyUrl": "https://console.x.ai",
+    "helpUrl": "https://docs.x.ai/developers/model-capabilities/video/generation",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "video",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "durationFormat": "integer",
+      "baseUrl": "https://api.x.ai/v1",
+      "model": "grok-imagine-video-1.5",
+      "submitPath": "/videos/generations",
+      "pollPath": "/videos/{{id}}",
+      "taskIdPath": "request_id",
+      "statusPath": "status",
+      "successValues": "done",
+      "failureValues": "failed,expired",
+      "resultPath": "video.url",
+      "maxDuration": 15,
+      "durationOptions": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 1
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "duration": "{{duration}}",
+      "aspect_ratio": "{{aspect}}",
+      "resolution": "720p"
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "duration": "{{duration}}",
+      "resolution": "720p",
+      "image": {
+        "url": "{{firstFrame}}"
+      }
+    },
+    "modelList": {
+      "path": "/video-generation-models",
+      "prefixes": [
+        "grok-imagine-video-1.5"
+      ]
+    }
+  }
+]

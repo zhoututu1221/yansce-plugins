@@ -1,0 +1,27 @@
+[
+  {
+    "id": "baidu-script",
+    "platform": "baidu",
+    "platformName": "百度智能云千帆",
+    "name": "文心 ERNIE 5.1",
+    "modelOptions": [
+      {
+        "id": "ernie-5.5-flash-preview",
+        "name": "文心 ERNIE 5.5 Flash（预览）",
+        "vision": false
+      }
+    ],
+    "summary": "剧本创作、改写和拆镜",
+    "keyUrl": "https://console.bce.baidu.com/qianfan/ais/console/apiKey",
+    "helpUrl": "https://cloud.baidu.com/product/qianfan.html",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "model": "ernie-5.1",
+      "protocol": "chat",
+      "vision": false
+    }
+  }
+]

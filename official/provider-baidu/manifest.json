@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-baidu",
+  "name": "百度智能云千帆",
+  "version": "1.0.0",
+  "description": "百度智能云大模型平台，支持文心系列中文剧本创作与拆镜",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ]
+}

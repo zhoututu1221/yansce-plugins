@@ -1,0 +1,43 @@
+[
+  {
+    "id": "anthropic-script",
+    "platform": "anthropic",
+    "platformName": "Anthropic Claude",
+    "name": "Claude Haiku 5.5",
+    "modelOptions": [
+      {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "vision": true
+      },
+      {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vision": true
+      },
+      {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://platform.claude.com/settings/keys",
+    "helpUrl": "https://platform.claude.com/docs/en/models/overview",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "model": "claude-haiku-5-5",
+      "protocol": "chat",
+      "vision": true,
+      "authMode": "header",
+      "authHeader": "x-api-key",
+      "headers": {
+        "anthropic-version": "2023-06-01"
+      },
+      "chatStyle": "anthropic"
+    }
+  }
+]

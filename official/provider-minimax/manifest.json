@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-minimax",
+  "name": "MiniMax 海螺",
+  "version": "1.0.0",
+  "description": "海螺全能创作平台，覆盖剧本、生图、视频与中文角色声音设计",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本",
+    "生图",
+    "视频",
+    "声音"
+  ]
+}

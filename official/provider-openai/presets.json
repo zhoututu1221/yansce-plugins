@@ -1,0 +1,101 @@
+[
+  {
+    "id": "openai-script",
+    "platform": "openai",
+    "platformName": "OpenAI",
+    "name": "GPT-6 Luna",
+    "modelOptions": [
+      {
+        "id": "gpt-6.1-terra",
+        "name": "GPT-6.1 Terra",
+        "vision": true
+      },
+      {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "vision": true
+      },
+      {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "vision": true
+      },
+      {
+        "id": "gpt-5.4-mini",
+        "name": "GPT-5.4 mini",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://platform.openai.com/api-keys",
+    "helpUrl": "https://developers.openai.com/api/docs/models/all",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-6-luna",
+      "protocol": "chat",
+      "vision": true
+    }
+  },
+  {
+    "id": "openai-image",
+    "platform": "openai",
+    "platformName": "OpenAI",
+    "name": "GPT Image 2.6 Flare",
+    "modelOptions": [
+      {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "GPT Image 2.6 Sunburst"
+      },
+      {
+        "id": "gpt-image-2.5-flare",
+        "name": "GPT Image 2.5 Flare"
+      },
+      {
+        "id": "gpt-image-2.5-sunburst",
+        "name": "GPT Image 2.5 Sunburst"
+      }
+    ],
+    "summary": "用文字生成图片，也可用已有图片引导画面",
+    "keyUrl": "https://platform.openai.com/api-keys",
+    "helpUrl": "https://developers.openai.com/api/docs/guides/image-generation",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "gpt-image-2.6-flare",
+      "submitPath": "/images/generations",
+      "referenceSubmitPath": "/images/edits",
+      "resultPath": "data.0.b64_json",
+      "resultEncoding": "base64",
+      "referenceMode": "dataUrl",
+      "maxReferences": 8,
+      "imageFormat": "openai-edit"
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}\n画幅比例 {{aspect}}",
+      "size": "auto",
+      "n": 1
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}\n画幅比例 {{aspect}}",
+      "size": "auto",
+      "n": 1,
+      "images": "{{referenceImages}}"
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "gpt-image-2.6-",
+        "gpt-image-2.5-"
+      ]
+    }
+  }
+]

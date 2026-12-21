@@ -1,0 +1,86 @@
+[
+  {
+    "id": "vidu-video",
+    "platform": "vidu",
+    "platformName": "Vidu 生数科技",
+    "name": "Vidu Q3 Turbo",
+    "modelOptions": [
+      {
+        "id": "viduq4-preview",
+        "name": "Vidu Q4（预览）",
+        "summary": "用首帧图生成 1–16 秒视频",
+        "config": {
+          "allowTextOnly": false,
+          "minReferences": 1,
+          "submitPath": "/img2video"
+        },
+        "body": {
+          "model": "{{model}}",
+          "prompt": "{{prompt}}",
+          "duration": "{{duration}}",
+          "resolution": "720p",
+          "images": "{{referenceImages}}"
+        }
+      },
+      {
+        "id": "viduq3-pro",
+        "name": "Vidu Q3 Pro"
+      },
+      {
+        "id": "viduq3-pro-fast",
+        "name": "Vidu Q3 Pro Fast"
+      }
+    ],
+    "summary": "生成 1–16 秒视频，可用一张图作为首帧",
+    "keyUrl": "https://platform.vidu.com",
+    "helpUrl": "https://platform.vidu.com/docs/model-map",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "video",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "durationFormat": "integer",
+      "baseUrl": "https://api.vidu.com/ent/v2",
+      "model": "viduq3-turbo",
+      "authMode": "header",
+      "authHeader": "Authorization",
+      "authPrefix": "Token ",
+      "submitPath": "/text2video",
+      "referenceSubmitPath": "/img2video",
+      "pollPath": "/tasks/{{id}}/creations",
+      "taskIdPath": "task_id",
+      "statusPath": "state",
+      "successValues": "success",
+      "failureValues": "failed,cancelled,canceled",
+      "resultPath": "creations.0.url",
+      "maxDuration": 16,
+      "durationOptions": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+      "aspectMap": {
+        "2.35:1": "16:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 1
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "duration": "{{duration}}",
+      "resolution": "720p",
+      "aspect_ratio": "{{aspect}}"
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "duration": "{{duration}}",
+      "resolution": "720p",
+      "images": "{{referenceImages}}"
+    }
+  }
+]

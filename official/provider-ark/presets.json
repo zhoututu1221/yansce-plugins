@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ark-script",
+    "platform": "ark",
+    "platformName": "火山方舟",
+    "name": "豆包 Seed 2.1 Lite",
+    "modelOptions": [
+      {
+        "id": "doubao-seed-2-1-pro-260915",
+        "name": "豆包 Seed 2.1 Pro",
+        "vision": true
+      },
+      {
+        "id": "doubao-seed-evolving",
+        "name": "豆包 Evolving Seed",
+        "vision": false
+      },
+      {
+        "id": "doubao-seed-2-1-turbo-260628",
+        "name": "豆包 Seed 2.1 Turbo",
+        "vision": true
+      },
+      {
+        "id": "doubao-seed-2-0-lite-260428",
+        "name": "豆包 Seed 2.0 Lite（LTS）",
+        "vision": true
+      },
+      {
+        "id": "doubao-seed-2-0-mini-260428",
+        "name": "豆包 Seed 2.0 Mini（LTS）",
+        "vision": true
+      }
+    ],
+    "summary": "写剧本、拆分镜，也能从参考图提取画风",
+    "keyUrl": "https://ark.volcengine.com/region:cn-beijing/apikey",
+    "helpUrl": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "doubao-seed-2-1-lite-260915",
+      "protocol": "chat",
+      "vision": true
+    }
+  },
+  {
+    "id": "ark-image",
+    "platform": "ark",
+    "platformName": "火山方舟",
+    "name": "Seedream 5.5",
+    "modelOptions": [
+      {
+        "id": "doubao-seedream-5-0-pro-260628",
+        "name": "Seedream 5.0 Pro"
+      },
+      {
+        "id": "doubao-seedream-5-0-flash-260915",
+        "name": "Seedream 5.0 Flash"
+      },
+      {
+        "id": "doubao-seedream-4-0-260415",
+        "name": "Seedream 4.0",
+        "config": {
+          "maxReferences": 14
+        }
+      }
+    ],
+    "summary": "生成封面、分镜图和角色参考图，最多 10 张参考图",
+    "keyUrl": "https://ark.volcengine.com/region:cn-beijing/apikey",
+    "helpUrl": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/image-generation-api",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "image",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "doubao-seedream-5-5-261028",
+      "protocol": "http",
+      "submitPath": "/images/generations",
+      "resultPath": "data.0.url",
+      "allowTextOnly": true,
+      "referenceMode": "dataUrl",
+      "maxReferences": 10
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "image": "{{referenceImages}}",
+      "size": "{{imageSize}}",
+      "sequential_image_generation": "disabled",
+      "response_format": "url"
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "doubao-seedream-5-",
+        "doubao-seedream-4-"
+      ]
+    }
+  },
+  {
+    "id": "ark-video",
+    "platform": "ark",
+    "platformName": "火山方舟",
+    "name": "Seedance 2.5 Flash",
+    "modelOptions": [
+      {
+        "id": "doubao-seedance-2-5-260628",
+        "name": "Seedance 2.5"
+      },
+      {
+        "id": "doubao-seedance-2-0-260128",
+        "name": "Seedance 2.0",
+        "summary": "生成 4–15 秒有声视频，支持参考图和角色音色",
+        "config": {
+          "maxDuration": 15,
+          "durationOptions": "4,5,6,7,8,9,10,11,12,13,14,15",
+          "maxReferences": 9,
+          "maxAudioReferences": 3
+        }
+      },
+      {
+        "id": "doubao-seedance-2-0-fast-260128",
+        "name": "Seedance 2.0 Fast",
+        "summary": "生成 4–15 秒有声视频，支持参考图和角色音色",
+        "config": {
+          "maxDuration": 15,
+          "durationOptions": "4,5,6,7,8,9,10,11,12,13,14,15",
+          "maxReferences": 9,
+          "maxAudioReferences": 3
+        }
+      }
+    ],
+    "summary": "生成 4–30 秒有声视频，支持参考图和角色音色",
+    "setupNote": "请先在方舟开通对应视频模型。",
+    "keyUrl": "https://ark.volcengine.com/region:cn-beijing/apikey",
+    "helpUrl": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "video",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "doubao-seedance-2-5-flash-261115",
+      "protocol": "http",
+      "submitPath": "/contents/generations/tasks",
+      "pollPath": "/contents/generations/tasks/{{id}}",
+      "taskIdPath": "id",
+      "resultPath": "content.video_url",
+      "statusPath": "status",
+      "successValues": "succeeded",
+      "failureValues": "failed,canceled,cancelled,expired",
+      "allowTextOnly": true,
+      "referenceMode": "dataUrl",
+      "maxReferences": 10,
+      "maxAudioReferences": 5,
+      "maxDuration": 30,
+      "durationOptions": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30"
+    },
+    "body": {
+      "model": "{{model}}",
+      "content": "{{referenceContent}}",
+      "ratio": "{{aspect}}",
+      "duration": "{{duration}}",
+      "resolution": "720p",
+      "generate_audio": true
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "doubao-seedance-2-5-"
+      ]
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "elevenlabs-voice",
+    "platform": "elevenlabs",
+    "platformName": "ElevenLabs",
+    "name": "ElevenLabs Voice Design v3",
+    "modelOptions": [
+      {
+        "id": "eleven_multilingual_ttv_v2",
+        "name": "ElevenLabs Voice Design v2"
+      }
+    ],
+    "summary": "根据角色的声音特点生成可试听的音色样本",
+    "setupNote": "请在密钥权限中开启 Voice Design。",
+    "keyUrl": "https://elevenlabs.io/docs/help-center/technical/how-do-i-authorize-myself-using-an-api-key",
+    "helpUrl": "https://elevenlabs.io/docs/api-reference/text-to-voice/design",
+    "checkPath": "/models",
+    "checkModel": false,
+    "config": {
+      "kind": "audio",
+      "baseUrl": "https://api.elevenlabs.io/v1",
+      "model": "eleven_ttv_v3",
+      "protocol": "http",
+      "authMode": "header",
+      "authHeader": "xi-api-key",
+      "submitPath": "/text-to-voice/design",
+      "resultPath": "previews.*.audio_base_64",
+      "resultEncoding": "base64",
+      "audioFormat": "mp3",
+      "voiceDescriptionLength": [
+        20,
+        1000
+      ],
+      "voiceSampleLength": [
+        100,
+        1000
+      ]
+    },
+    "body": {
+      "model_id": "{{model}}",
+      "voice_description": "{{voiceDescription}}",
+      "text": "{{text}}",
+      "auto_generate_text": false,
+      "stream_previews": false
+    }
+  }
+]

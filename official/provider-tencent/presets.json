@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tencent-script",
+    "platform": "tencent",
+    "platformName": "腾讯云 TokenHub",
+    "name": "混元 Hy4 Flash",
+    "modelOptions": [
+      {
+        "id": "hy4",
+        "name": "混元 Hy4",
+        "vision": true
+      }
+    ],
+    "summary": "剧本创作、拆镜和参考图风格分析",
+    "keyUrl": "https://console.cloud.tencent.com/tokenhub",
+    "helpUrl": "https://cloud.tencent.com/document/product/1823/130051",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+      "model": "hy4-flash",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 1,
+  "id": "selected-shots",
+  "name": "所选镜头",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.1",
+  "author": "your-github-name",
+  "description": "统计选中镜头的预计时长，列出本次手动选择的技能。",
+  "category": "tool",
+  "tags": [
+    "分镜"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "summary",
+        "title": "所选镜头",
+        "entry": "main.js",
+        "permissions": [
+          "shots:read",
+          "skills:read"
+        ]
+      }
+    ]
+  }
+}

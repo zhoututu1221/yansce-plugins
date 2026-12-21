@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-together",
+  "name": "Together AI",
+  "version": "1.0.0",
+  "description": "海外开源大模型高速托管平台，支持多种主流开源文本模型",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "海外",
+    "聚合平台",
+    "剧本"
+  ]
+}

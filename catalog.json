@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugins",
+  "entries": [
+    {
+      "id": "provider-anthropic",
+      "name": "Anthropic Claude",
+      "version": "1.0.0",
+      "description": "提供 Anthropic Claude 的剧本与拆镜服务预设。",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "anthropic-script",
+          "name": "Claude Haiku 5.5",
+          "platform": "anthropic",
+          "platformName": "Anthropic Claude",
+          "kind": "text",
+          "model": "claude-haiku-5-5",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Claude Sonnet 5.5",
+            "Claude Opus 5.5",
+            "Claude Fable 5.2"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "620d35bf12737a453e4e3642576a3718dbb8c65d5484854f59a8888e3c8cc43e",
+        "presets.json": "d26f293039470713e915ae15e4a78b181179d7159089a199303ec89913b1a96b"
+      }
+    },
+    {
+      "id": "provider-ark",
+      "name": "火山方舟",
+      "version": "1.0.0",
+      "description": "提供 火山方舟 的剧本与拆镜、图片生成、视频生成服务预设。",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本",
+        "生图",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "ark-script",
+          "name": "豆包 Seed 2.1 Lite",
+          "platform": "ark",
+          "platformName": "火山方舟",
+          "kind": "text",
+          "model": "doubao-seed-2-1-lite-260915",
+          "summary": "写剧本、拆分镜，也能从参考图提取画风",
+          "extraModels": [
+            "豆包 Seed 2.1 Pro",
+            "豆包 Evolving Seed",
+            "豆包 Seed 2.1 Turbo",
+            "豆包 Seed 2.0 Lite（LTS）",
+            "豆包 Seed 2.0 Mini（LTS）"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "ark-image",
+          "name": "Seedream 5.5",
+          "platform": "ark",
+          "platformName": "火山方舟",
+          "kind": "image",
+          "model": "doubao-seedream-5-5-261028",
+          "summary": "生成封面、分镜图和角色参考图，最多 10 张参考图",
+          "extraModels": [
+            "Seedream 5.0 Pro",
+            "Seedream 5.0 Flash",
+            "Seedream 4.0"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "ark-video",
+          "name": "Seedance 2.5 Flash",
+          "platform": "ark",
+          "platformName": "火山方舟",
+          "kind": "video",
+          "model": "doubao-seedance-2-5-flash-261115",
+          "summary": "生成 4–30 秒有声视频，支持参考图和角色音色",
+          "extraModels": [
+            "Seedance 2.5",
+            "Seedance 2.0",
+            "Seedance 2.0 Fast"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "97004783f5cd956591c21c64d2c8fb15f977f99a414b24528331c0cae4407e27",
+        "presets.json": "853a0f1daa63b491707302a6b7c9833d252072ac67649f2e6cd88c73e184d16c"
+      }
+    },
+    {
+      "id": "provider-baidu",
+      "name": "百度智能云千帆",
+      "version": "1.0.0",
+      "description": "百度智能云大模型平台，支持文心系列中文剧本创作与拆镜",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "baidu-script",
+          "name": "文心 ERNIE 5.1",
+          "platform": "baidu",
+          "platformName": "百度智能云千帆",
+          "kind": "text",
+          "model": "ernie-5.1",
+          "summary": "剧本创作、改写和拆镜",
+          "extraModels": [
+            "文心 ERNIE 5.5 Flash（预览）"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "dc5aa13afefd595c5e10ea6b1001968d0370bfbe7e2685dd8275a09d88273570",
+        "presets.json": "3fe595cea6000d9cdc7899673a7a37aabc04a2f32cbb562d38797ae75737c03b"
+      }
+    },
+    {
+      "id": "provider-deepseek",
+      "name": "DeepSeek",
+      "version": "1.0.0",
+      "description": "提供 DeepSeek 的剧本与拆镜服务预设。",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "deepseek-script",
+          "name": "DeepSeek V4.1 Flash",
+          "platform": "deepseek",
+          "platformName": "DeepSeek",
+          "kind": "text",
+          "model": "deepseek-flash",
+          "summary": "写剧本、改写对白，也能从参考图提取画风",
+          "extraModels": [
+            "DeepSeek V4 Pro"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "604a5d109ef8ad920566c957a812b73934eec999cab4911c855097cf4f8cf727",
+        "presets.json": "4cbdae478506c5557b2807332e485e530b0fe28f47c4118b15dc2c21e5192062"
+      }
+    },
+    {
+      "id": "provider-elevenlabs",
+      "name": "ElevenLabs",
+      "version": "1.0.0",
+      "description": "高拟真多语种角色声音设计，适合定制专属音色样本",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "声音"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "elevenlabs-voice",
+          "name": "ElevenLabs Voice Design v3",
+          "platform": "elevenlabs",
+          "platformName": "ElevenLabs",
+          "kind": "audio",
+          "model": "eleven_ttv_v3",
+          "summary": "根据角色的声音特点生成可试听的音色样本",
+          "extraModels": [
+            "ElevenLabs Voice Design v2"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "18a412a39264c8c03aa246d937c5c0364b390eda317e5571d05f9ed1e9e8d6a1",
+        "presets.json": "afc48cf4856d111857cf2e098a0dbdb33899e2f4e4d001754e1ecee1e9410d75"
+      }
+    },
+    {
+      "id": "provider-fal",
+      "name": "fal",
+      "version": "1.0.0",
+      "description": "高速云端图像生成平台，支持 FLUX 等热门开源生图模型",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "聚合平台",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "fal-image",
+          "name": "FLUX.2 Max",
+          "platform": "fal",
+          "platformName": "fal",
+          "kind": "image",
+          "model": "fal-ai/flux-2-max",
+          "summary": "用文字快速生成分镜图和概念图",
+          "extraModels": [
+            "GPT Image 2.6 Flare",
+            "GPT Image 2.6 Sunburst",
+            "FLUX.2 Dev",
+            "FLUX.1 Schnell"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "e46037a106b1e9d0387a15b6072f623675abd673df3abc835c56093be4cf98ee",
+        "presets.json": "86ae209400bc74b3431cdce8272e8d8aec6eb0b27652f60c1f6ac3ce5210c7ca"
+      }
+    },
+    {
+      "id": "provider-google",
+      "name": "Google Gemini",
+      "version": "1.0.0",
+      "description": "提供 Google Gemini 的剧本与拆镜、图片生成服务预设。",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "google-script",
+          "name": "Gemini 4 Hydrogen",
+          "platform": "google",
+          "platformName": "Google Gemini",
+          "kind": "text",
+          "model": "gemini-4-hydrogen",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Gemini 4 Neon",
+            "Gemini 4 Carbon",
+            "Gemini 4 Argon",
+            "Gemini 3.8 Flash"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "google-image",
+          "name": "Nano Banana 2",
+          "platform": "google",
+          "platformName": "Google Gemini",
+          "kind": "image",
+          "model": "gemini-3.1-flash-image",
+          "summary": "用文字或参考图生成和修改分镜图、角色图与封面",
+          "extraModels": [
+            "Nano Banana Pro",
+            "Nano Banana 2 Lite"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "d5d54609ffc1f18c84c1239b482743f057496c8eecfff81d29231a1d2ce31dc5",
+        "presets.json": "e1249a769e0ce1ddfe558c0cd342d9613291f12af9b357351673ef3c7cf2babf"
+      }
+    },
+    {
+      "id": "provider-groq",
+      "name": "Groq",
+      "version": "1.0.0",
+      "description": "超低延迟海外推理平台，适合快速剧本生成与批量拆镜",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "groq-script",
+          "name": "Qwen3.8 27B",
+          "platform": "groq",
+          "platformName": "Groq",
+          "kind": "text",
+          "model": "qwen/qwen3.8-27b",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "GPT-OSS 20B",
+            "GPT-OSS 120B"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "a0b30a942503cb92d6deabc9c392f3b747f22c1eea5f52fd6b857e1f12810b64",
+        "presets.json": "4d519a9ff05d4874b6c71dce8187242ac82492d3083f4331868813978f3e26f9"
+      }
+    },
+    {
+      "id": "provider-ideogram",
+      "name": "Ideogram",
+      "version": "1.0.0",
+      "description": "擅长文字排版、海报构图与设计感的海外生图服务",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "ideogram-image",
+          "name": "Ideogram 4.6",
+          "platform": "ideogram",
+          "platformName": "Ideogram",
+          "kind": "image",
+          "model": "ideogram-4-6",
+          "summary": "生成带文字的封面、海报和画面",
+          "extraModels": [
+            "Ideogram 4.0",
+            "Ideogram 4.5",
+            "Ideogram 3.0"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "433ccffe13f85e03f6585c43832db0cbb984713bd4effd626c88eac6e7030b15",
+        "presets.json": "6a5351d68164874932f412ea4d1a22e7479405fd8a091a622484f6cdc86c0f97"
+      }
+    },
+    {
+      "id": "provider-kimi",
+      "name": "月之暗面 Kimi",
+      "version": "1.0.0",
+      "description": "月之暗面长文本大模型，擅长长剧本续写、改编与结构拆解",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "kimi-script",
+          "name": "Kimi K3.1 Pro",
+          "platform": "kimi",
+          "platformName": "月之暗面 Kimi",
+          "kind": "text",
+          "model": "kimi-k3.1-pro",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Kimi K3.1 Pro HighSpeed",
+            "Kimi K3",
+            "Kimi K2.6"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "7ba7e420b67a6645b1863c685d3264b2cd8059ffdd2b24e0464003f5d88f9946",
+        "presets.json": "7a381e81379b4104a4245a5a2dd714062db02e6e6550e8c1f2166633145d4f3d"
+      }
+    },
+    {
+      "id": "provider-kling",
+      "name": "可灵 AI（中国内地旧接口）",
+      "version": "1.0.0",
+      "description": "提供 可灵 AI（中国内地旧接口） 的视频生成服务预设。",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "kling-video",
+          "name": "可灵 视频 3.0",
+          "platform": "kling",
+          "platformName": "可灵 AI（中国内地旧接口）",
+          "kind": "video",
+          "model": "kling-v3",
+          "summary": "用文字或一张首帧图生成 5 或 10 秒视频",
+          "extraModels": [
+            "可灵 视频 2.6"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "0e5698b44b1d160255d4ce0c0bc6445023e3a672ec223c8975236f770f659d15",
+        "presets.json": "eef66ee273567e24a5455d301cc25df863d9b92bac6f734adda7fbced46fb048"
+      }
+    },
+    {
+      "id": "provider-kling-global",
+      "name": "可灵 AI（国际）",
+      "version": "1.0.0",
+      "description": "提供 可灵 AI（国际） 的视频生成服务预设。",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "kling-global-video",
+          "name": "可灵 Kling 4.0",
+          "platform": "kling-global",
+          "platformName": "可灵 AI（国际）",
+          "kind": "video",
+          "model": "kling-4.0",
+          "summary": "用文字或一张首帧图生成 3–30 秒有声视频",
+          "extraModels": [
+            "可灵 Kling 4.0 Flash"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "1e64cb1c1b687cf1ea230ab2a2621668fef501a66e3bf5582f4392a7330d56fb",
+        "presets.json": "f186a77a1ac7e1a9d7731aa1558421d04f8e1aefacbd92f20e7ee363bb97c635"
+      }
+    },
+    {
+      "id": "provider-lmstudio",
+      "name": "LM Studio（本机）",
+      "version": "1.0.0",
+      "description": "连接本机 LM Studio 服务，免费离线运行本地大语言模型",
+      "author": "yansce",
+      "tags": [
+        "本机",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "lmstudio-script",
+          "name": "LM Studio",
+          "platform": "lmstudio",
+          "platformName": "LM Studio（本机）",
+          "kind": "text",
+          "model": "qwen/qwen3.8-27b",
+          "summary": "连接 LM Studio 的本机服务器，使用已下载的模型",
+          "extraModels": [],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "c1088e7c32f1a07b5d181d47bdd2a995c9b32217efbdc13a1a1055dc2714c6ef",
+        "presets.json": "a4e99f864dc2fb81d9670fa5598fe8f751f9ab0d99c8b9fb8dce8ba661ec22db"
+      }
+    },
+    {
+      "id": "provider-luma",
+      "name": "Luma AI",
+      "version": "1.0.0",
+      "description": "电影感图像与视频生成（Ray / Uni 系列），运镜自然流畅",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "生图",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "luma-image",
+          "name": "Luma Uni-1.1",
+          "platform": "luma",
+          "platformName": "Luma AI",
+          "kind": "image",
+          "model": "uni-1",
+          "summary": "用文字生成分镜图和概念图",
+          "extraModels": [
+            "Luma Uni-1 Max"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "luma-video",
+          "name": "Luma Ray 3.2",
+          "platform": "luma",
+          "platformName": "Luma AI",
+          "kind": "video",
+          "model": "ray-3.2",
+          "summary": "用文字生成 5 或 10 秒的分镜视频",
+          "extraModels": [],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "25921749b97fec981f4ab4566267e41d125adbdcfc9499cf73abae7859c9d745",
+        "presets.json": "8e1e3add25b9043ed1c22d6c03663863018d30fd016706b7ee1b455d757a741a"
+      }
+    },
+    {
+      "id": "provider-minimax",
+      "name": "MiniMax 海螺",
+      "version": "1.0.0",
+      "description": "海螺全能创作平台，覆盖剧本、生图、视频与中文角色声音设计",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本",
+        "生图",
+        "视频",
+        "声音"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "minimax-script",
+          "name": "MiniMax M3.1 Flash",
+          "platform": "minimax",
+          "platformName": "MiniMax 海螺",
+          "kind": "text",
+          "model": "MiniMax-M3.1-Flash",
+          "summary": "剧本创作、拆镜和参考图风格分析",
+          "extraModels": [
+            "MiniMax M3"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "minimax-image",
+          "name": "MiniMax H3 Image",
+          "platform": "minimax",
+          "platformName": "MiniMax 海螺",
+          "kind": "image",
+          "model": "MiniMax-H3-Image",
+          "summary": "用文字生成图片，支持带参考图编辑",
+          "extraModels": [
+            "MiniMax H3 Image Highspeed"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "minimax-video",
+          "name": "MiniMax H3",
+          "platform": "minimax",
+          "platformName": "MiniMax 海螺",
+          "kind": "video",
+          "model": "MiniMax-H3",
+          "summary": "用文字或一张首帧图生成 4–15 秒视频",
+          "extraModels": [
+            "MiniMax H3 Highspeed",
+            "MiniMax H3 Lite",
+            "MiniMax H3 Max",
+            "海螺 Hailuo 2.3"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "minimax-voice",
+          "name": "MiniMax 声音设计",
+          "platform": "minimax",
+          "platformName": "MiniMax 海螺",
+          "kind": "audio",
+          "model": "voice_design",
+          "summary": "用声音描述和台词生成角色试听样本",
+          "extraModels": [],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "1199a8c4046431b045ba656554718792bafaebaa2a5be2e871788dff56b1419a",
+        "presets.json": "e4a4ef288bfe09730be42d2cdb606774458aef2cc8a6740d2cc097a628855ffb"
+      }
+    },
+    {
+      "id": "provider-mistral",
+      "name": "Mistral AI",
+      "version": "1.0.0",
+      "description": "欧洲轻量高效文本模型，响应快、结构化输出稳定",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "mistral-script",
+          "name": "Mistral Small 4",
+          "platform": "mistral",
+          "platformName": "Mistral AI",
+          "kind": "text",
+          "model": "mistral-small-2603",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Mistral Medium 3.5",
+            "Mistral Large 4"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "946c9f4c6d9a4f6d7b5ffdabd518391506146dadd1473f037b39ccdbf1a6b272",
+        "presets.json": "5a0dc155a5ee50e5f141c55a2de81a01a1c6b98db4b993d84b194a80d81a7818"
+      }
+    },
+    {
+      "id": "provider-ollama",
+      "name": "Ollama（本机）",
+      "version": "1.0.0",
+      "description": "提供 Ollama（本机） 的剧本与拆镜服务预设。",
+      "author": "yansce",
+      "tags": [
+        "本机",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "ollama-script",
+          "name": "Ollama",
+          "platform": "ollama",
+          "platformName": "Ollama（本机）",
+          "kind": "text",
+          "model": "qwen3.8:27b",
+          "summary": "连接已启动的 Ollama，使用本机下载的模型",
+          "extraModels": [],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "232323b92f309e994b9917e88273f0ac05a3e27d1ac920b50c23eef7ac6067e1",
+        "presets.json": "0a9583b58272fe61b4561c676f5bfe426740b039dd91c7a17a4e95ab28d17f50"
+      }
+    },
+    {
+      "id": "provider-openai",
+      "name": "OpenAI",
+      "version": "1.0.0",
+      "description": "提供 OpenAI 的剧本与拆镜、图片生成服务预设。",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "openai-script",
+          "name": "GPT-6 Luna",
+          "platform": "openai",
+          "platformName": "OpenAI",
+          "kind": "text",
+          "model": "gpt-6-luna",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "GPT-6.1 Terra",
+            "GPT-6.2 Sol",
+            "GPT-6.2 Astra",
+            "GPT-5.4 mini"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "openai-image",
+          "name": "GPT Image 2.6 Flare",
+          "platform": "openai",
+          "platformName": "OpenAI",
+          "kind": "image",
+          "model": "gpt-image-2.6-flare",
+          "summary": "用文字生成图片，也可用已有图片引导画面",
+          "extraModels": [
+            "GPT Image 2.6 Sunburst",
+            "GPT Image 2.5 Flare",
+            "GPT Image 2.5 Sunburst"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "d3f1f17af49133b53c201442cde4f302e7756e0e1ad0d4bd3713c2c73d6b11fe",
+        "presets.json": "364b2f4e4a4495fd3a3e15cc84dcec93562e5f11ede787682b559171254071bd"
+      }
+    },
+    {
+      "id": "provider-openrouter",
+      "name": "OpenRouter",
+      "version": "1.0.0",
+      "description": "海外多模型聚合网关，一把密钥按需切换百余款主流大模型",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "聚合平台",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "openrouter-script",
+          "name": "Gemini 4 Hydrogen",
+          "platform": "openrouter",
+          "platformName": "OpenRouter",
+          "kind": "text",
+          "model": "google/gemini-4-hydrogen",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Claude Sonnet 5.5",
+            "GPT-6.2 Sol"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "e99558f6d87482ddb6580ab8cb16de32ea0cf468f608131bb006215bfa9572a2",
+        "presets.json": "85b341f04f031d9ebca6f0884f8ad62779f7fe64ad2ffedbff958c8606dfea66"
+      }
+    },
+    {
+      "id": "provider-pixverse",
+      "name": "PixVerse",
+      "version": "1.0.0",
+      "description": "国产风格化视频生成平台，出片快、动态表现力强",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "pixverse-video",
+          "name": "PixVerse V6 Max",
+          "platform": "pixverse",
+          "platformName": "PixVerse",
+          "kind": "video",
+          "model": "v6-max",
+          "summary": "用文字生成短视频",
+          "extraModels": [
+            "PixVerse C1",
+            "PixVerse V6"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "d67bf2f90255711800ddb37333b8ac2d5543d283a2d5cee57a80176fdebd1d26",
+        "presets.json": "5de6b6b2287f86846b8fcce54432053099ab58e8cb1ea76be5df4b174b1570b8"
+      }
+    },
+    {
+      "id": "provider-qwen",
+      "name": "阿里云百炼",
+      "version": "1.0.0",
+      "description": "提供 阿里云百炼 的剧本与拆镜、图片生成、视频生成、角色声音设计服务预设。",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本",
+        "生图",
+        "视频",
+        "声音"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "qwen-script",
+          "name": "千问 Qwen3.7 Plus",
+          "platform": "qwen",
+          "platformName": "阿里云百炼",
+          "kind": "text",
+          "model": "qwen3.7-plus",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "千问 Qwen4 Max",
+            "千问 Qwen3.8 Flash",
+            "千问 Qwen3.8 Omni Flash",
+            "千问 Qwen3.6 Plus"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "qwen-image",
+          "name": "千问图像 3.0 Pro",
+          "platform": "qwen",
+          "platformName": "阿里云百炼",
+          "kind": "image",
+          "model": "qwen-image-3.0-pro",
+          "summary": "用文字或参考图生成角色设定、分镜和封面",
+          "extraModels": [
+            "千问图像 3.0",
+            "万相 Wan 2.7 Image Pro",
+            "万相 Wan 2.7 Image"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "qwen-video",
+          "name": "万相 Wan 3.0",
+          "platform": "qwen",
+          "platformName": "阿里云百炼",
+          "kind": "video",
+          "model": "wan3.0-video",
+          "summary": "生成 2–30 秒有声视频，支持文字和多张参考图",
+          "extraModels": [
+            "万相 Wan 3.0 Prime",
+            "HappyHorse 1.1 文生视频",
+            "可灵 Kling 4.0（百炼）",
+            "万相 Wan 2.7",
+            "万相 Wan 2.7 参考生视频"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "qwen-voice",
+          "name": "百炼 CosyVoice 3.5 Plus",
+          "platform": "qwen",
+          "platformName": "阿里云百炼",
+          "kind": "audio",
+          "model": "cosyvoice-v3.5-plus",
+          "summary": "描述角色声音，生成一段试听样本",
+          "extraModels": [
+            "百炼 CosyVoice 3.5 Flash",
+            "百炼 CosyVoice 3 Plus",
+            "百炼 CosyVoice 3 Flash"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "750e8e967134f599c4fe91c40ed450a0245b958cdbc16249b649122b2b3c6910",
+        "presets.json": "b0a9605066e069a0137d7ee793e83f7ae7dc5a3f0aad00c102405ec38fe04929"
+      }
+    },
+    {
+      "id": "provider-replicate",
+      "name": "Replicate",
+      "version": "1.0.0",
+      "description": "云端开源模型托管平台，按次调用 FLUX 等社区热门生图模型",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "聚合平台",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "replicate-image",
+          "name": "FLUX.2 Pro",
+          "platform": "replicate",
+          "platformName": "Replicate",
+          "kind": "image",
+          "model": "black-forest-labs/flux-2-pro",
+          "summary": "用文字生成分镜图和初版概念图",
+          "extraModels": [
+            "FLUX.2 Max",
+            "FLUX.1 Schnell",
+            "FLUX.1 Dev"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "077409e0af76e6af24a171a98163927374ebc4cd1c8c7bdb763adec3e648072c",
+        "presets.json": "9cd259a2f746e2fada32e6af256d4ae61793f57db8a8547ec5dd36450db3fbbd"
+      }
+    },
+    {
+      "id": "provider-runway",
+      "name": "Runway",
+      "version": "1.0.0",
+      "description": "专业影视级图像与视频生成（Gen-4 / Gen-4.5），质感稳定",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "生图",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "runway-image",
+          "name": "Runway Gen-4 Image",
+          "platform": "runway",
+          "platformName": "Runway",
+          "kind": "image",
+          "model": "gen4_image",
+          "summary": "用文字或参考图制作人物、场景和风格设定",
+          "extraModels": [
+            "GPT Image 2.6 Flare",
+            "GPT Image 2.6 Sunburst",
+            "Runway Gen-4 Image Turbo"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "runway-video",
+          "name": "Runway Gen-4.5",
+          "platform": "runway",
+          "platformName": "Runway",
+          "kind": "video",
+          "model": "gen4.5",
+          "summary": "用文字或一张首帧图生成 2–10 秒视频",
+          "extraModels": [
+            "可灵 Kling 4.0（Runway）",
+            "可灵 Kling 4.0 Flash（Runway）",
+            "Runway Gen-4 Turbo"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "6f6051c65f62c417d6ccd06297f7669899b8deb88deb9e6f1b784e4633780cde",
+        "presets.json": "297d1190f34b374249a67ba8410bc20d8aee5aee5698b911eecbe068079fa521"
+      }
+    },
+    {
+      "id": "provider-siliconflow",
+      "name": "硅基流动 SiliconFlow",
+      "version": "1.0.0",
+      "description": "国内高性价比模型聚合平台，提供 DeepSeek、MOSS 生图等服务",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "聚合平台",
+        "剧本",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "siliconflow-script",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "platform": "siliconflow",
+          "platformName": "硅基流动 SiliconFlow",
+          "kind": "text",
+          "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Kimi K2.6 Pro",
+            "Qwen3-VL 235B Instruct"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "siliconflow-image",
+          "name": "MOSS Image",
+          "platform": "siliconflow",
+          "platformName": "硅基流动 SiliconFlow",
+          "kind": "image",
+          "model": "OpenMOSS-Team/MOSS-Image",
+          "summary": "用文字生成封面、分镜图和设定参考图",
+          "extraModels": [
+            "Kolors",
+            "FLUX.1 Schnell"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "4c517e174425afa3006008cd281cd789464487d848ecbb4f65093af13ab93656",
+        "presets.json": "82af3efe823dd3ea8dd422919eaf8addff24d5884ea24fe26985c307c31c6b42"
+      }
+    },
+    {
+      "id": "provider-stability",
+      "name": "Stability AI",
+      "version": "1.0.0",
+      "description": "Stable Diffusion 官方图像生成服务，支持多种画风出图",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "生图"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "stability-image",
+          "name": "Stable Image Core",
+          "platform": "stability",
+          "platformName": "Stability AI",
+          "kind": "image",
+          "model": "stable-image-core",
+          "summary": "从文字生成分镜、角色和概念图",
+          "extraModels": [
+            "Stable Image Ultra",
+            "Stable Diffusion 3.5 Large",
+            "Stable Diffusion 3.5 Large Turbo",
+            "Stable Diffusion 3.5 Medium"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "8e538df365ceb7641f44729a9df99113b8e61fa51245852b843451f6dd65f33b",
+        "presets.json": "3b8648b9b9d7c6435e45eb4e8f62e70014f73e630b5577c18a89472894ae81ee"
+      }
+    },
+    {
+      "id": "provider-stepfun",
+      "name": "阶跃星辰 StepFun",
+      "version": "1.0.0",
+      "description": "阶跃星辰多模态文本模型，擅长中文叙事与视觉理解",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "stepfun-script",
+          "name": "Step 3.7 Flash",
+          "platform": "stepfun",
+          "platformName": "阶跃星辰 StepFun",
+          "kind": "text",
+          "model": "step-3.7-flash",
+          "summary": "剧本创作、改写和拆镜",
+          "extraModels": [
+            "阶跃 Step 5（预览）"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "1447f4d4296dc01da11eb4d3581a6d9bf1aa5b482943ab14fdb9f7efe293748e",
+        "presets.json": "7c5c2bfc9ddc102a692c1b3e5c1f14096207682d182ba88710dc7095e01bd6be"
+      }
+    },
+    {
+      "id": "provider-tencent",
+      "name": "腾讯云 TokenHub",
+      "version": "1.0.0",
+      "description": "腾讯云混元大模型接入，中文理解稳定、适合剧本与拆镜",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "tencent-script",
+          "name": "混元 Hy4 Flash",
+          "platform": "tencent",
+          "platformName": "腾讯云 TokenHub",
+          "kind": "text",
+          "model": "hy4-flash",
+          "summary": "剧本创作、拆镜和参考图风格分析",
+          "extraModels": [
+            "混元 Hy4"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "b0eef236c65cffdad79bd80b778d2e3a408105562a2155fba181a5d35524f731",
+        "presets.json": "862f59ea9d3de09d5e653ba4963d5bd09d9036e15d9fa5d607b79d93894a5aee"
+      }
+    },
+    {
+      "id": "provider-together",
+      "name": "Together AI",
+      "version": "1.0.0",
+      "description": "海外开源大模型高速托管平台，支持多种主流开源文本模型",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "聚合平台",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "together-script",
+          "name": "Kimi K3.1 Pro",
+          "platform": "together",
+          "platformName": "Together AI",
+          "kind": "text",
+          "model": "moonshotai/Kimi-K3.1-Pro",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Qwen3.5 9B",
+            "DeepSeek V4.1 Flash 1017"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "8ded6ac6a1f60280339e9f3aeb2ba656eaa98d88251695a25d25a72e7175678e",
+        "presets.json": "e8f3f247a0513329b1519e996fcaeb043e3bfdcea03d0d736acd64433f8b4cc2"
+      }
+    },
+    {
+      "id": "provider-vidu",
+      "name": "Vidu 生数科技",
+      "version": "1.0.0",
+      "description": "生数科技国产视频生成模型，擅长多图参考与主体一致性保持",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "vidu-video",
+          "name": "Vidu Q3 Turbo",
+          "platform": "vidu",
+          "platformName": "Vidu 生数科技",
+          "kind": "video",
+          "model": "viduq3-turbo",
+          "summary": "生成 1–16 秒视频，可用一张图作为首帧",
+          "extraModels": [
+            "Vidu Q4（预览）",
+            "Vidu Q3 Pro",
+            "Vidu Q3 Pro Fast"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "eb7fcfe3fed5de6342714bc1b75b35413cfeb56fad4b0838276cc7d7ca150c5b",
+        "presets.json": "fb34862387c5e6049e516a7438767150c7fcf3ee2fd31e9ff9eb432a7570fbaf"
+      }
+    },
+    {
+      "id": "provider-xai",
+      "name": "xAI Grok",
+      "version": "1.0.0",
+      "description": "xAI Grok 全家桶，支持文本剧本、Grok Imagine 生图与视频",
+      "author": "yansce",
+      "tags": [
+        "海外",
+        "剧本",
+        "生图",
+        "视频"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "xai-script",
+          "name": "Grok 4.7",
+          "platform": "xai",
+          "platformName": "xAI Grok",
+          "kind": "text",
+          "model": "grok-4.7",
+          "summary": "剧本、拆镜和参考图风格分析",
+          "extraModels": [
+            "Grok 4.6"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "xai-image",
+          "name": "Grok Imagine Image 2.0",
+          "platform": "xai",
+          "platformName": "xAI Grok",
+          "kind": "image",
+          "model": "grok-imagine-image-2.0",
+          "summary": "生成角色、场景和封面，可带一张参考图",
+          "extraModels": [],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        },
+        {
+          "id": "xai-video",
+          "name": "Grok Imagine Video 1.5",
+          "platform": "xai",
+          "platformName": "xAI Grok",
+          "kind": "video",
+          "model": "grok-imagine-video-1.5",
+          "summary": "用文字或一张首帧图生成 1–15 秒有声视频",
+          "extraModels": [
+            "Grok Imagine Video 1.5 Lite"
+          ],
+          "supportsModelList": true,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "5b6def9c12b9fa1c7a9bf3bcc7943b357d569996820b4c8cc8b15c01786ed546",
+        "presets.json": "6550ed1d52dee9c3d3eec5a6f98140accbeec41afb59406033679baa40b225af"
+      }
+    },
+    {
+      "id": "provider-zhipu",
+      "name": "智谱 BigModel",
+      "version": "1.0.0",
+      "description": "智谱 GLM 系列大模型，中文剧本撰写与结构化拆镜表现均衡",
+      "author": "yansce",
+      "tags": [
+        "国内",
+        "剧本"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "provider",
+      "channel": "official",
+      "presets": [
+        {
+          "id": "zhipu-script",
+          "name": "智谱 GLM-5.3 Flash",
+          "platform": "zhipu",
+          "platformName": "智谱 BigModel",
+          "kind": "text",
+          "model": "glm-5.3-flash",
+          "summary": "剧本创作、拆镜和参考图风格分析",
+          "extraModels": [
+            "智谱 GLM-5.3 FlashX",
+            "智谱 GLM-5.3"
+          ],
+          "supportsModelList": false,
+          "supportsCustomModel": true
+        }
+      ],
+      "commands": [],
+      "files": {
+        "manifest.json": "726bb4cdd16bf7465cdbb302fe49e9a4f6bdcf1915d2aa4c6539b10be41a9eab",
+        "presets.json": "3a85fe85c1ff9c371ca48afb68cc8e51713aa0c6e8418a274df42794d8632a69"
+      }
+    },
+    {
+      "id": "shot-statistics",
+      "name": "分镜统计",
+      "version": "1.0.0",
+      "description": "汇总当前剧集的分镜数、预计时长和已采用的图像与视频。",
+      "author": "言戏",
+      "tags": [
+        "分镜",
+        "统计"
+      ],
+      "minAppVersion": "0.1.1",
+      "changelog": "",
+      "category": "tool",
+      "channel": "official",
+      "presets": [],
+      "commands": [
+        {
+          "id": "stats",
+          "title": "分镜统计",
+          "entry": "main.js",
+          "permissions": [
+            "shots:read"
+          ]
+        }
+      ],
+      "files": {
+        "main.js": "91bd842fbcd50710d2da4ba7621a83b0ab6edd1022146c503c5baf10736e448d",
+        "manifest.json": "2471a3d2c0d85a58798b09b9bf1f952dcbb52957822d5049ff0911648c678fa0"
+      }
+    }
+  ]
+}

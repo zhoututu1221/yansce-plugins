@@ -1,0 +1,32 @@
+[
+  {
+    "id": "together-script",
+    "platform": "together",
+    "platformName": "Together AI",
+    "name": "Kimi K3.1 Pro",
+    "modelOptions": [
+      {
+        "id": "Qwen/Qwen3.5-9B",
+        "name": "Qwen3.5 9B",
+        "vision": true
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "vision": false
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://api.together.ai/settings/api-keys",
+    "helpUrl": "https://docs.together.ai/docs/serverless/models",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.together.xyz/v1",
+      "model": "moonshotai/Kimi-K3.1-Pro",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "stepfun-script",
+    "platform": "stepfun",
+    "platformName": "阶跃星辰 StepFun",
+    "name": "Step 3.7 Flash",
+    "modelOptions": [
+      {
+        "id": "step-5-preview",
+        "name": "阶跃 Step 5（预览）",
+        "vision": true
+      }
+    ],
+    "summary": "剧本创作、改写和拆镜",
+    "keyUrl": "https://platform.stepfun.com/interface-key",
+    "helpUrl": "https://platform.stepfun.com/cookbook/step-5-vision-structured",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.stepfun.com/v1",
+      "model": "step-3.7-flash",
+      "protocol": "chat",
+      "vision": false
+    }
+  }
+]

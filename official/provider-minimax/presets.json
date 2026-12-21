@@ -1,0 +1,241 @@
+[
+  {
+    "id": "minimax-script",
+    "platform": "minimax",
+    "platformName": "MiniMax 海螺",
+    "name": "MiniMax M3.1 Flash",
+    "modelOptions": [
+      {
+        "id": "MiniMax-M3",
+        "name": "MiniMax M3",
+        "vision": true
+      }
+    ],
+    "summary": "剧本创作、拆镜和参考图风格分析",
+    "keyUrl": "https://platform.minimax.cn/user-center/basic-information/interface-key",
+    "helpUrl": "https://platform.minimax.cn/docs/guides/models-intro",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.minimax.cn/v1",
+      "model": "MiniMax-M3.1-Flash",
+      "protocol": "chat",
+      "vision": true
+    }
+  },
+  {
+    "id": "minimax-image",
+    "platform": "minimax",
+    "platformName": "MiniMax 海螺",
+    "name": "MiniMax H3 Image",
+    "modelOptions": [
+      {
+        "id": "MiniMax-H3-Image-Highspeed",
+        "name": "MiniMax H3 Image Highspeed"
+      }
+    ],
+    "summary": "用文字生成图片，支持带参考图编辑",
+    "keyUrl": "https://platform.minimax.cn/user-center/basic-information/interface-key",
+    "helpUrl": "https://platform.minimax.cn/docs/guides/image-generation",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://api.minimax.cn/v1",
+      "model": "MiniMax-H3-Image",
+      "submitPath": "/images/generations",
+      "referenceSubmitPath": "/images/edits",
+      "resultPath": "data.0.url",
+      "aspectMap": {
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "2.35:1": "21:9",
+        "default": "16:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 16,
+      "imageFormat": "openai-edit"
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}",
+      "area": "1K",
+      "response_format": "url",
+      "n": 1
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "aspect_ratio": "{{aspect}}",
+      "area": "1K",
+      "response_format": "url",
+      "n": 1,
+      "images": "{{referenceImages}}"
+    }
+  },
+  {
+    "id": "minimax-video",
+    "platform": "minimax",
+    "platformName": "MiniMax 海螺",
+    "name": "MiniMax H3",
+    "modelOptions": [
+      {
+        "id": "MiniMax-H3-Highspeed",
+        "name": "MiniMax H3 Highspeed"
+      },
+      {
+        "id": "MiniMax-H3-Lite",
+        "name": "MiniMax H3 Lite"
+      },
+      {
+        "id": "MiniMax-H3-Max",
+        "name": "MiniMax H3 Max",
+        "summary": "用文字或一张首帧图生成 5–15 秒视频",
+        "config": {
+          "durationOptions": "5,6,7,8,9,10,11,12,13,14,15"
+        }
+      },
+      {
+        "id": "MiniMax-Hailuo-2.3",
+        "name": "海螺 Hailuo 2.3",
+        "summary": "生成 6 或 10 秒视频，可用一张图作为首帧",
+        "config": {
+          "baseUrl": "https://api.minimax.cn/v1",
+          "errorCodePath": "base_resp.status_code",
+          "pollPath": "/query/video_generation?task_id={{id}}",
+          "successValues": "Success",
+          "failureValues": "Fail,Failed,Cancelled",
+          "fetchResultPath": "/files/retrieve?file_id={{id}}",
+          "fetchResultIdPath": "file_id",
+          "resultPath": "file.download_url",
+          "maxDuration": 10,
+          "durationOptions": "6,10"
+        },
+        "body": {
+          "model": "{{model}}",
+          "prompt": "{{prompt}}\n画幅比例 {{aspect}}",
+          "duration": "{{duration}}",
+          "resolution": "768P"
+        },
+        "referenceBody": {
+          "model": "{{model}}",
+          "prompt": "{{prompt}}",
+          "duration": "{{duration}}",
+          "resolution": "768P",
+          "first_frame_image": "{{firstFrame}}"
+        }
+      }
+    ],
+    "summary": "用文字或一张首帧图生成 4–15 秒视频",
+    "keyUrl": "https://platform.minimax.cn/user-center/basic-information/interface-key",
+    "helpUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "video",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "durationFormat": "integer",
+      "baseUrl": "https://api.minimax.cn/v2",
+      "model": "MiniMax-H3",
+      "submitPath": "/video_generation",
+      "pollPath": "/query/video_generation/{{id}}",
+      "taskIdPath": "task_id",
+      "statusPath": "status",
+      "successValues": "succeeded",
+      "failureValues": "failed,cancelled,canceled",
+      "resultPath": "content.url",
+      "maxDuration": 15,
+      "durationOptions": "4,5,6,7,8,9,10,11,12,13,14,15",
+      "aspectMap": {
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "2.35:1": "21:9",
+        "default": "16:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 1
+    },
+    "body": {
+      "model": "{{model}}",
+      "content": [
+        {
+          "type": "text",
+          "text": "{{prompt}}"
+        }
+      ],
+      "duration": "{{duration}}",
+      "resolution": "768P",
+      "ratio": "{{aspect}}"
+    },
+    "referenceBody": {
+      "model": "{{model}}",
+      "content": [
+        {
+          "type": "text",
+          "text": "{{prompt}}"
+        },
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "{{firstFrame}}"
+          },
+          "role": "first_frame"
+        }
+      ],
+      "duration": "{{duration}}",
+      "resolution": "768P",
+      "ratio": "adaptive"
+    }
+  },
+  {
+    "id": "minimax-voice",
+    "platform": "minimax",
+    "platformName": "MiniMax 海螺",
+    "name": "MiniMax 声音设计",
+    "summary": "用声音描述和台词生成角色试听样本",
+    "keyUrl": "https://platform.minimax.cn/user-center/basic-information/interface-key",
+    "helpUrl": "https://platform.minimax.cn/docs/api-reference/voice-design-design",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "audio",
+      "protocol": "http",
+      "baseUrl": "https://api.minimax.cn/v1",
+      "errorCodePath": "base_resp.status_code",
+      "model": "voice_design",
+      "submitPath": "/voice_design",
+      "resultPath": "trial_audio",
+      "resultEncoding": "hex",
+      "audioFormat": "mp3",
+      "voiceDescriptionLength": [
+        1,
+        500
+      ],
+      "voiceSampleLength": [
+        1,
+        500
+      ]
+    },
+    "body": {
+      "prompt": "{{voiceDescription}}",
+      "preview_text": "{{text}}"
+    },
+    "customModel": {
+      "pathInput": true,
+      "config": {
+        "submitPath": "/{{modelPath}}"
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-tencent",
+  "name": "腾讯云 TokenHub",
+  "version": "1.0.0",
+  "description": "腾讯云混元大模型接入，中文理解稳定、适合剧本与拆镜",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ]
+}

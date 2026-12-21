@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-groq",
+  "name": "Groq",
+  "version": "1.0.0",
+  "description": "超低延迟海外推理平台，适合快速剧本生成与批量拆镜",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "海外",
+    "剧本"
+  ]
+}

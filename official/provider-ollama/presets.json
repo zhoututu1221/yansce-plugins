@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ollama-script",
+    "platform": "ollama",
+    "platformName": "Ollama（本机）",
+    "name": "Ollama",
+    "summary": "连接已启动的 Ollama，使用本机下载的模型",
+    "keyUrl": "https://docs.ollama.com/api/openai-compatibility",
+    "helpUrl": "https://docs.ollama.com/api/openai-compatibility",
+    "checkPath": "/models",
+    "checkModel": true,
+    "localModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "model": "qwen3.8:27b",
+      "protocol": "chat",
+      "vision": false,
+      "authMode": "none"
+    }
+  }
+]

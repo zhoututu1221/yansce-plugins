@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-stepfun",
+  "name": "阶跃星辰 StepFun",
+  "version": "1.0.0",
+  "description": "阶跃星辰多模态文本模型，擅长中文叙事与视觉理解",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ]
+}

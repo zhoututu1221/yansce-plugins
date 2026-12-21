@@ -1,0 +1,32 @@
+[
+  {
+    "id": "openrouter-script",
+    "platform": "openrouter",
+    "platformName": "OpenRouter",
+    "name": "Gemini 4 Hydrogen",
+    "modelOptions": [
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "vision": true
+      },
+      {
+        "id": "openai/gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://openrouter.ai/settings/keys",
+    "helpUrl": "https://openrouter.ai/discover",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "google/gemini-4-hydrogen",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

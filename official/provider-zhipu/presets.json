@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zhipu-script",
+    "platform": "zhipu",
+    "platformName": "智谱 BigModel",
+    "name": "智谱 GLM-5.3 Flash",
+    "modelOptions": [
+      {
+        "id": "glm-5.3-flashx",
+        "name": "智谱 GLM-5.3 FlashX",
+        "vision": true
+      },
+      {
+        "id": "glm-5.3",
+        "name": "智谱 GLM-5.3",
+        "vision": false
+      }
+    ],
+    "summary": "剧本创作、拆镜和参考图风格分析",
+    "keyUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+    "helpUrl": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-5.3-flash",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

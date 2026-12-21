@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-deepseek",
+  "name": "DeepSeek",
+  "version": "1.0.0",
+  "description": "提供 DeepSeek 的剧本与拆镜服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "国内",
+    "剧本"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}

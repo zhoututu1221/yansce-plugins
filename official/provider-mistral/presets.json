@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mistral-script",
+    "platform": "mistral",
+    "platformName": "Mistral AI",
+    "name": "Mistral Small 4",
+    "modelOptions": [
+      {
+        "id": "mistral-medium-3-5",
+        "name": "Mistral Medium 3.5",
+        "vision": true
+      },
+      {
+        "id": "mistral-large-4-0",
+        "name": "Mistral Large 4",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://console.mistral.ai/api-keys",
+    "helpUrl": "https://docs.mistral.ai/models",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "model": "mistral-small-2603",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

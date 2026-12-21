@@ -1,0 +1,94 @@
+[
+  {
+    "id": "replicate-image",
+    "platform": "replicate",
+    "platformName": "Replicate",
+    "name": "FLUX.2 Pro",
+    "modelOptions": [
+      {
+        "id": "black-forest-labs/flux-2-max",
+        "name": "FLUX.2 Max"
+      },
+      {
+        "id": "black-forest-labs/flux-schnell",
+        "name": "FLUX.1 Schnell",
+        "config": {
+          "resultPath": "output.0",
+          "referenceMode": "none",
+          "maxReferences": 0
+        },
+        "body": {
+          "input": {
+            "prompt": "{{prompt}}",
+            "aspect_ratio": "{{aspect}}",
+            "num_outputs": 1,
+            "output_format": "png"
+          }
+        }
+      },
+      {
+        "id": "black-forest-labs/flux-dev",
+        "name": "FLUX.1 Dev",
+        "config": {
+          "resultPath": "output.0",
+          "referenceMode": "none",
+          "maxReferences": 0
+        },
+        "body": {
+          "input": {
+            "prompt": "{{prompt}}",
+            "aspect_ratio": "{{aspect}}",
+            "num_outputs": 1,
+            "output_format": "png"
+          }
+        }
+      }
+    ],
+    "summary": "用文字生成分镜图和初版概念图",
+    "keyUrl": "https://replicate.com/account/api-tokens",
+    "helpUrl": "https://replicate.com/black-forest-labs/flux-2-pro",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://api.replicate.com/v1",
+      "model": "black-forest-labs/flux-2-pro",
+      "submitPath": "/models/{{modelPath}}/predictions",
+      "pollPath": "/predictions/{{id}}",
+      "taskIdPath": "id",
+      "statusPath": "status",
+      "successValues": "succeeded",
+      "failureValues": "failed,canceled",
+      "resultPath": "output",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 8
+    },
+    "body": {
+      "input": {
+        "prompt": "{{prompt}}",
+        "aspect_ratio": "{{aspect}}",
+        "output_format": "png"
+      }
+    },
+    "referenceBody": {
+      "input": {
+        "prompt": "{{prompt}}",
+        "aspect_ratio": "{{aspect}}",
+        "output_format": "png",
+        "input_images": "{{referenceImages}}"
+      }
+    }
+  }
+]

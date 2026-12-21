@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-lmstudio",
+  "name": "LM Studio（本机）",
+  "version": "1.0.0",
+  "description": "连接本机 LM Studio 服务，免费离线运行本地大语言模型",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "本机",
+    "剧本"
+  ]
+}

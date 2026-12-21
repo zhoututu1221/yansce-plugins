@@ -1,0 +1,112 @@
+[
+  {
+    "id": "google-script",
+    "platform": "google",
+    "platformName": "Google Gemini",
+    "name": "Gemini 4 Hydrogen",
+    "modelOptions": [
+      {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "vision": true
+      },
+      {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vision": true
+      },
+      {
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "vision": true
+      },
+      {
+        "id": "gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://aistudio.google.com/api-keys",
+    "helpUrl": "https://aistudio.google.com/docs/models",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-4-hydrogen",
+      "protocol": "chat",
+      "vision": true
+    }
+  },
+  {
+    "id": "google-image",
+    "platform": "google",
+    "platformName": "Google Gemini",
+    "name": "Nano Banana 2",
+    "modelOptions": [
+      {
+        "id": "gemini-3-pro-image",
+        "name": "Nano Banana Pro"
+      },
+      {
+        "id": "gemini-3.1-flash-lite-image",
+        "name": "Nano Banana 2 Lite"
+      }
+    ],
+    "summary": "用文字或参考图生成和修改分镜图、角色图与封面",
+    "keyUrl": "https://aistudio.google.com/api-keys",
+    "helpUrl": "https://aistudio.google.com/docs/image-generation",
+    "checkPath": "/models",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-3.1-flash-image",
+      "authMode": "header",
+      "authHeader": "x-goog-api-key",
+      "submitPath": "/models/{{model}}:generateContent",
+      "resultPath": "candidates.*.content.parts.*.inlineData.data",
+      "resultEncoding": "base64",
+      "aspectMap": {
+        "2.35:1": "21:9",
+        "default": "16:9",
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "21:9": "21:9"
+      },
+      "referenceMode": "dataUrl",
+      "maxReferences": 6,
+      "imageFormat": "gemini"
+    },
+    "body": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": "{{referenceContent}}"
+        }
+      ],
+      "generationConfig": {
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "imageConfig": {
+          "aspectRatio": "{{aspect}}"
+        }
+      }
+    },
+    "modelList": {
+      "path": "/models",
+      "prefixes": [
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-3-pro-image"
+      ]
+    }
+  }
+]

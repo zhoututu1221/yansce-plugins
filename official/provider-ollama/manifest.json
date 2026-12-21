@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-ollama",
+  "name": "Ollama（本机）",
+  "version": "1.0.0",
+  "description": "提供 Ollama（本机） 的剧本与拆镜服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "本机",
+    "剧本"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}

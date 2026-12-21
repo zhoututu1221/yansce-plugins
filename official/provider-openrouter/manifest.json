@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-openrouter",
+  "name": "OpenRouter",
+  "version": "1.0.0",
+  "description": "海外多模型聚合网关，一把密钥按需切换百余款主流大模型",
+  "author": "yansce",
+  "category": "provider",
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  },
+  "tags": [
+    "官方",
+    "海外",
+    "聚合平台",
+    "剧本"
+  ]
+}

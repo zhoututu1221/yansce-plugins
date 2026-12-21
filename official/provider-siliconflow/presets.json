@@ -1,0 +1,98 @@
+[
+  {
+    "id": "siliconflow-script",
+    "platform": "siliconflow",
+    "platformName": "硅基流动 SiliconFlow",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "modelOptions": [
+      {
+        "id": "Pro/moonshotai/Kimi-K2.6",
+        "name": "Kimi K2.6 Pro",
+        "vision": true
+      },
+      {
+        "id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+        "name": "Qwen3-VL 235B Instruct",
+        "vision": true
+      }
+    ],
+    "summary": "剧本、拆镜和参考图风格分析",
+    "keyUrl": "https://cloud.siliconflow.cn/account/ak",
+    "helpUrl": "https://docs.siliconflow.cn/docs/release-notes/overview",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.siliconflow.cn/v1",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "protocol": "chat",
+      "vision": true
+    }
+  },
+  {
+    "id": "siliconflow-image",
+    "platform": "siliconflow",
+    "platformName": "硅基流动 SiliconFlow",
+    "name": "MOSS Image",
+    "modelOptions": [
+      {
+        "id": "Kwai-Kolors/Kolors",
+        "name": "Kolors",
+        "config": {
+          "aspectMap": {
+            "16:9": "1280x768",
+            "9:16": "768x1280",
+            "1:1": "1024x1024",
+            "4:3": "1152x864",
+            "3:4": "864x1152",
+            "2.35:1": "1344x576",
+            "default": "1024x1024"
+          }
+        }
+      },
+      {
+        "id": "black-forest-labs/FLUX.1-schnell",
+        "name": "FLUX.1 Schnell",
+        "config": {
+          "aspectMap": {
+            "16:9": "1280x720",
+            "9:16": "720x1280",
+            "1:1": "1024x1024",
+            "4:3": "1024x768",
+            "3:4": "768x1024",
+            "2.35:1": "1344x576",
+            "default": "1024x1024"
+          }
+        }
+      }
+    ],
+    "summary": "用文字生成封面、分镜图和设定参考图",
+    "keyUrl": "https://cloud.siliconflow.cn/account/ak",
+    "helpUrl": "https://docs.siliconflow.cn/docs/release-notes/overview",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://api.siliconflow.cn/v1",
+      "model": "OpenMOSS-Team/MOSS-Image",
+      "submitPath": "/images/generations",
+      "resultPath": "data.0.url",
+      "aspectMap": {
+        "16:9": "1280x720",
+        "9:16": "720x1280",
+        "1:1": "1024x1024",
+        "4:3": "1152x864",
+        "3:4": "864x1152",
+        "2.35:1": "1536x640",
+        "default": "1024x1024"
+      }
+    },
+    "body": {
+      "model": "{{model}}",
+      "prompt": "{{prompt}}",
+      "image_size": "{{aspect}}"
+    }
+  }
+]

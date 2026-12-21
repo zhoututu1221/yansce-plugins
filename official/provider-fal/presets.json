@@ -1,0 +1,57 @@
+[
+  {
+    "id": "fal-image",
+    "platform": "fal",
+    "platformName": "fal",
+    "name": "FLUX.2 Max",
+    "modelOptions": [
+      {
+        "id": "openai/gpt-image-2.6/flare/text-to-image",
+        "name": "GPT Image 2.6 Flare"
+      },
+      {
+        "id": "openai/gpt-image-2.6/sunburst/text-to-image",
+        "name": "GPT Image 2.6 Sunburst"
+      },
+      {
+        "id": "fal-ai/flux-2",
+        "name": "FLUX.2 Dev"
+      },
+      {
+        "id": "fal-ai/flux/schnell",
+        "name": "FLUX.1 Schnell"
+      }
+    ],
+    "summary": "用文字快速生成分镜图和概念图",
+    "keyUrl": "https://fal.ai/dashboard/keys",
+    "helpUrl": "https://fal.ai/models/fal-ai/flux-2-max/api",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "image",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "baseUrl": "https://fal.run",
+      "model": "fal-ai/flux-2-max",
+      "authMode": "header",
+      "authHeader": "Authorization",
+      "authPrefix": "Key ",
+      "submitPath": "/{{modelPath}}",
+      "resultPath": "images.0.url",
+      "aspectMap": {
+        "16:9": "landscape_16_9",
+        "9:16": "portrait_16_9",
+        "1:1": "square_hd",
+        "4:3": "landscape_4_3",
+        "3:4": "portrait_4_3",
+        "2.35:1": "landscape_16_9",
+        "default": "landscape_16_9"
+      }
+    },
+    "body": {
+      "prompt": "{{prompt}}",
+      "image_size": "{{aspect}}",
+      "num_images": 1
+    }
+  }
+]

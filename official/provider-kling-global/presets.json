@@ -1,0 +1,80 @@
+[
+  {
+    "id": "kling-global-video",
+    "platform": "kling-global",
+    "platformName": "可灵 AI（国际）",
+    "name": "可灵 Kling 4.0",
+    "summary": "用文字或一张首帧图生成 3–30 秒有声视频",
+    "keyUrl": "https://kling.ai/document-api/apiReference/commonInfo",
+    "helpUrl": "https://kling.ai/document-api/api/usage-guide/kling-4-0",
+    "checkPath": "",
+    "checkModel": false,
+    "config": {
+      "kind": "video",
+      "protocol": "http",
+      "allowTextOnly": true,
+      "durationFormat": "integer",
+      "baseUrl": "https://api-singapore.klingai.com",
+      "model": "kling-4.0",
+      "submitPath": "/text-to-video/{{modelPath}}",
+      "pollPath": "/tasks?task_ids={{id}}",
+      "taskIdPath": "data.id",
+      "statusPath": "data.0.status",
+      "successValues": "succeeded",
+      "failureValues": "failed",
+      "errorCodePath": "code",
+      "resultPath": "data.0.outputs.0.url",
+      "maxDuration": 30,
+      "durationOptions": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30",
+      "aspectMap": {
+        "16:9": "16:9",
+        "9:16": "9:16",
+        "1:1": "1:1",
+        "4:3": "4:3",
+        "3:4": "3:4",
+        "2.35:1": "21:9",
+        "default": "16:9"
+      },
+      "referenceSubmitPath": "/omni-video/{{modelPath}}",
+      "referenceMode": "dataUrl",
+      "maxReferences": 1,
+      "imageFormat": "plain-base64"
+    },
+    "body": {
+      "prompt": "{{prompt}}",
+      "settings": {
+        "duration": "{{duration}}",
+        "resolution": "720p",
+        "aspect_ratio": "{{aspect}}"
+      }
+    },
+    "modelOptions": [
+      {
+        "id": "kling-4.0-flash",
+        "name": "可灵 Kling 4.0 Flash",
+        "summary": "用文字或一张首帧图生成 3–20 秒有声视频",
+        "config": {
+          "maxDuration": 20,
+          "durationOptions": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"
+        }
+      }
+    ],
+    "referenceBody": {
+      "contents": [
+        {
+          "type": "prompt",
+          "text": "{{prompt}}"
+        },
+        {
+          "type": "first_frame",
+          "url": "{{firstFrame}}",
+          "id": "Image1"
+        }
+      ],
+      "settings": {
+        "duration": "{{duration}}",
+        "resolution": "720p"
+      }
+    }
+  }
+]

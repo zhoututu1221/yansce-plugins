@@ -1,0 +1,27 @@
+[
+  {
+    "id": "deepseek-script",
+    "platform": "deepseek",
+    "platformName": "DeepSeek",
+    "name": "DeepSeek V4.1 Flash",
+    "modelOptions": [
+      {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "vision": false
+      }
+    ],
+    "summary": "写剧本、改写对白，也能从参考图提取画风",
+    "keyUrl": "https://platform.deepseek.com/api_keys",
+    "helpUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checkPath": "/models",
+    "checkModel": true,
+    "config": {
+      "kind": "text",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "protocol": "chat",
+      "vision": true
+    }
+  }
+]

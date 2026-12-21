@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-anthropic",
+  "name": "Anthropic Claude",
+  "version": "1.0.0",
+  "description": "提供 Anthropic Claude 的剧本与拆镜服务预设。",
+  "author": "yansce",
+  "category": "provider",
+  "tags": [
+    "官方",
+    "海外",
+    "剧本"
+  ],
+  "contributes": {
+    "providerPresets": [
+      "presets.json"
+    ]
+  }
+}
