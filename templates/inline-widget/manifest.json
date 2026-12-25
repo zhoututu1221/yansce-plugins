@@ -1,0 +1,13 @@
+{
+  "manifestVersion": 3,
+  "id": "inline-widget",
+  "name": "内嵌挂件示例",
+  "version": "1.0.0",
+  "minAppVersion": "0.5.0",
+  "author": "local",
+  "category": "tool",
+  "description": "免构建纯 JS 示例：直接嵌入分镜表顶部，保存插件配置到工作区 SQLite。",
+  "tags": ["示例", "分镜"],
+  "main": "index.js",
+  "styles": ["style.css"]
+}

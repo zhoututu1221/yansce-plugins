@@ -1,0 +1,12 @@
+{
+  "manifestVersion": 3,
+  "id": "react-mod",
+  "name": "React 深度魔改示例",
+  "version": "1.0.0",
+  "minAppVersion": "0.5.0",
+  "author": "local",
+  "category": "tool",
+  "description": "TSX + React Hooks 完整魔改示例：注册顶栏独立页面、不锁屏侧边栏、右键菜单与实时样式注入。",
+  "tags": ["示例", "魔改"],
+  "main": "index.js"
+}

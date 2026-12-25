@@ -34,7 +34,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "620d35bf12737a453e4e3642576a3718dbb8c65d5484854f59a8888e3c8cc43e",
         "presets.json": "d26f293039470713e915ae15e4a78b181179d7159089a199303ec89913b1a96b"
@@ -108,7 +109,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "97004783f5cd956591c21c64d2c8fb15f977f99a414b24528331c0cae4407e27",
         "presets.json": "853a0f1daa63b491707302a6b7c9833d252072ac67649f2e6cd88c73e184d16c"
@@ -144,7 +146,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "dc5aa13afefd595c5e10ea6b1001968d0370bfbe7e2685dd8275a09d88273570",
         "presets.json": "3fe595cea6000d9cdc7899673a7a37aabc04a2f32cbb562d38797ae75737c03b"
@@ -180,7 +183,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "604a5d109ef8ad920566c957a812b73934eec999cab4911c855097cf4f8cf727",
         "presets.json": "4cbdae478506c5557b2807332e485e530b0fe28f47c4118b15dc2c21e5192062"
@@ -216,7 +220,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "18a412a39264c8c03aa246d937c5c0364b390eda317e5571d05f9ed1e9e8d6a1",
         "presets.json": "afc48cf4856d111857cf2e098a0dbdb33899e2f4e4d001754e1ecee1e9410d75"
@@ -256,7 +261,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "e46037a106b1e9d0387a15b6072f623675abd673df3abc835c56093be4cf98ee",
         "presets.json": "86ae209400bc74b3431cdce8272e8d8aec6eb0b27652f60c1f6ac3ce5210c7ca"
@@ -311,7 +317,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "d5d54609ffc1f18c84c1239b482743f057496c8eecfff81d29231a1d2ce31dc5",
         "presets.json": "e1249a769e0ce1ddfe558c0cd342d9613291f12af9b357351673ef3c7cf2babf"
@@ -348,7 +355,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "a0b30a942503cb92d6deabc9c392f3b747f22c1eea5f52fd6b857e1f12810b64",
         "presets.json": "4d519a9ff05d4874b6c71dce8187242ac82492d3083f4331868813978f3e26f9"
@@ -386,7 +394,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "433ccffe13f85e03f6585c43832db0cbb984713bd4effd626c88eac6e7030b15",
         "presets.json": "6a5351d68164874932f412ea4d1a22e7479405fd8a091a622484f6cdc86c0f97"
@@ -424,7 +433,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "7ba7e420b67a6645b1863c685d3264b2cd8059ffdd2b24e0464003f5d88f9946",
         "presets.json": "7a381e81379b4104a4245a5a2dd714062db02e6e6550e8c1f2166633145d4f3d"
@@ -460,7 +470,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "0e5698b44b1d160255d4ce0c0bc6445023e3a672ec223c8975236f770f659d15",
         "presets.json": "eef66ee273567e24a5455d301cc25df863d9b92bac6f734adda7fbced46fb048"
@@ -496,7 +507,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "1e64cb1c1b687cf1ea230ab2a2621668fef501a66e3bf5582f4392a7330d56fb",
         "presets.json": "f186a77a1ac7e1a9d7731aa1558421d04f8e1aefacbd92f20e7ee363bb97c635"
@@ -530,7 +542,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "c1088e7c32f1a07b5d181d47bdd2a995c9b32217efbdc13a1a1055dc2714c6ef",
         "presets.json": "a4e99f864dc2fb81d9670fa5598fe8f751f9ab0d99c8b9fb8dce8ba661ec22db"
@@ -579,7 +592,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "25921749b97fec981f4ab4566267e41d125adbdcfc9499cf73abae7859c9d745",
         "presets.json": "8e1e3add25b9043ed1c22d6c03663863018d30fd016706b7ee1b455d757a741a"
@@ -661,7 +675,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "1199a8c4046431b045ba656554718792bafaebaa2a5be2e871788dff56b1419a",
         "presets.json": "e4a4ef288bfe09730be42d2cdb606774458aef2cc8a6740d2cc097a628855ffb"
@@ -698,7 +713,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "946c9f4c6d9a4f6d7b5ffdabd518391506146dadd1473f037b39ccdbf1a6b272",
         "presets.json": "5a0dc155a5ee50e5f141c55a2de81a01a1c6b98db4b993d84b194a80d81a7818"
@@ -732,7 +748,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "232323b92f309e994b9917e88273f0ac05a3e27d1ac920b50c23eef7ac6067e1",
         "presets.json": "0a9583b58272fe61b4561c676f5bfe426740b039dd91c7a17a4e95ab28d17f50"
@@ -788,7 +805,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "d3f1f17af49133b53c201442cde4f302e7756e0e1ad0d4bd3713c2c73d6b11fe",
         "presets.json": "364b2f4e4a4495fd3a3e15cc84dcec93562e5f11ede787682b559171254071bd"
@@ -826,7 +844,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "e99558f6d87482ddb6580ab8cb16de32ea0cf468f608131bb006215bfa9572a2",
         "presets.json": "85b341f04f031d9ebca6f0884f8ad62779f7fe64ad2ffedbff958c8606dfea66"
@@ -863,7 +882,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "d67bf2f90255711800ddb37333b8ac2d5543d283a2d5cee57a80176fdebd1d26",
         "presets.json": "5de6b6b2287f86846b8fcce54432053099ab58e8cb1ea76be5df4b174b1570b8"
@@ -955,7 +975,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "750e8e967134f599c4fe91c40ed450a0245b958cdbc16249b649122b2b3c6910",
         "presets.json": "b0a9605066e069a0137d7ee793e83f7ae7dc5a3f0aad00c102405ec38fe04929"
@@ -994,7 +1015,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "077409e0af76e6af24a171a98163927374ebc4cd1c8c7bdb763adec3e648072c",
         "presets.json": "9cd259a2f746e2fada32e6af256d4ae61793f57db8a8547ec5dd36450db3fbbd"
@@ -1049,7 +1071,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "6f6051c65f62c417d6ccd06297f7669899b8deb88deb9e6f1b784e4633780cde",
         "presets.json": "297d1190f34b374249a67ba8410bc20d8aee5aee5698b911eecbe068079fa521"
@@ -1103,7 +1126,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "4c517e174425afa3006008cd281cd789464487d848ecbb4f65093af13ab93656",
         "presets.json": "82af3efe823dd3ea8dd422919eaf8addff24d5884ea24fe26985c307c31c6b42"
@@ -1142,7 +1166,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "8e538df365ceb7641f44729a9df99113b8e61fa51245852b843451f6dd65f33b",
         "presets.json": "3b8648b9b9d7c6435e45eb4e8f62e70014f73e630b5577c18a89472894ae81ee"
@@ -1178,7 +1203,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "1447f4d4296dc01da11eb4d3581a6d9bf1aa5b482943ab14fdb9f7efe293748e",
         "presets.json": "7c5c2bfc9ddc102a692c1b3e5c1f14096207682d182ba88710dc7095e01bd6be"
@@ -1214,7 +1240,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "b0eef236c65cffdad79bd80b778d2e3a408105562a2155fba181a5d35524f731",
         "presets.json": "862f59ea9d3de09d5e653ba4963d5bd09d9036e15d9fa5d607b79d93894a5aee"
@@ -1252,7 +1279,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "8ded6ac6a1f60280339e9f3aeb2ba656eaa98d88251695a25d25a72e7175678e",
         "presets.json": "e8f3f247a0513329b1519e996fcaeb043e3bfdcea03d0d736acd64433f8b4cc2"
@@ -1290,7 +1318,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "eb7fcfe3fed5de6342714bc1b75b35413cfeb56fad4b0838276cc7d7ca150c5b",
         "presets.json": "fb34862387c5e6049e516a7438767150c7fcf3ee2fd31e9ff9eb432a7570fbaf"
@@ -1354,7 +1383,8 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "5b6def9c12b9fa1c7a9bf3bcc7943b357d569996820b4c8cc8b15c01786ed546",
         "presets.json": "6550ed1d52dee9c3d3eec5a6f98140accbeec41afb59406033679baa40b225af"
@@ -1391,40 +1421,11 @@
           "supportsCustomModel": true
         }
       ],
-      "commands": [],
+      "hasMain": false,
+      "styles": [],
       "files": {
         "manifest.json": "726bb4cdd16bf7465cdbb302fe49e9a4f6bdcf1915d2aa4c6539b10be41a9eab",
         "presets.json": "3a85fe85c1ff9c371ca48afb68cc8e51713aa0c6e8418a274df42794d8632a69"
-      }
-    },
-    {
-      "id": "shot-statistics",
-      "name": "分镜统计",
-      "version": "1.0.0",
-      "description": "汇总当前剧集的分镜数、预计时长和已采用的图像与视频。",
-      "author": "言戏",
-      "tags": [
-        "分镜",
-        "统计"
-      ],
-      "minAppVersion": "0.1.1",
-      "changelog": "",
-      "category": "tool",
-      "channel": "official",
-      "presets": [],
-      "commands": [
-        {
-          "id": "stats",
-          "title": "分镜统计",
-          "entry": "main.js",
-          "permissions": [
-            "shots:read"
-          ]
-        }
-      ],
-      "files": {
-        "main.js": "91bd842fbcd50710d2da4ba7621a83b0ab6edd1022146c503c5baf10736e448d",
-        "manifest.json": "2471a3d2c0d85a58798b09b9bf1f952dcbb52957822d5049ff0911648c678fa0"
       }
     }
   ]
